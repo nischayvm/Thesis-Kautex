@@ -1,0 +1,67 @@
+ANNAlyzer R03 | Bench prototype assembly notes
+
+The frame uses four 800 mm corner posts, 40 x 40 mm I-type slot 8 profile
+and supplier-finished rail lengths. Use front-left, front-right, rear-left
+and rear-right identifiers on both ends of each camera cable and on its
+removable module. The CAD uses C1, C2, C3 and C4 in that order.
+
+Setting the height
+
+The two camera crossbars and two longitudinal rails form one upper frame.
+Use equal-height supports under the upper frame before loosening its four
+post-facing M8 screws. Slide the frame on the four post slots, level the
+crossbars and retighten all four joints before removing the supports.
+The other screw in each angle holds the bracket to the rail.
+
+Each side light has its own rail. Support it, loosen the post-facing M8 at
+each end, set both ends to the same height, retighten and check the cable
+service loop. Measure lamp height to the center of the housing.
+
+FreeCAD Layout inputs, measured above the bench:
+  B15  All four camera pivots       600 to 715 mm      model opens at 700
+  B13  Left LED housing center      150 to 350 mm      model opens at 190
+  B23  Right LED housing center     150 to 350 mm      model opens at 190
+These are design review ranges. The spreadsheet allows values outside them.
+
+Aiming and removing a camera
+
+Support the housing, aim it using the live image and tighten the M8 pivot
+bolt and nut. B16 through B19 show the proposed initial crosswise tilts.
+The metal plate fixes the fore/aft cant. Confirm the clamp resists cable
+pull and vibration with the intended hardware before commissioning.
+
+For removal, disconnect the camera cable and support the camera and fork.
+Remove both M5 socket screws using a short 4 mm hex key. Pull the module
+toward the nearest end of the rig to clear the pins, then lower it. Keep
+the receiver on the rail and the pivot clamped. Refit the same module on
+its two pins, seat the faces, install the M5 screws and reconnect. Check
+the image against the original reference target before inspection.
+
+The pin pair uses one round mating hole and one horizontally relieved
+hole so pin spacing does not prevent seating. Production fits, material,
+surface finish and torque for the frame, pivot and service screws require
+supplier confirmation and a prototype slip and repeatability check.
+
+Hardware and supplier checks
+
+The camera fork, receiver and tilted camera plate are supplier-finished
+parts. Ordinary socket screws, nuts, dowels, profiles and angle brackets
+make up their connections. No machining is planned at the assembly bench.
+The FRAMOS pattern is 62 x 35.55 mm. M4 x 12 through the modeled 8 mm
+plate gives 4 mm nominal engagement. Verify the actual stack and stay
+within the FRAMOS limits of 5 mm insertion and 1 Nm tightening torque.
+
+The FOGE bars are housing envelopes. Confirm the exact end mounting kit,
+its attachment to slot 8, and connector and cable clearance before ordering.
+The modeled angle brackets and T-nuts use simplified stock envelopes.
+Match their hole positions and fastener stack to the purchased hardware.
+
+Confirm usable RGB coverage, selected depth mode, holding force and
+return-to-position on a bench prototype. Record a reference image for
+each camera after the first alignment and after refitting.
+
+Supplier references
+https://docs.framos.com/en/latest/D400e/UserManual.html
+https://www.motedis.com/de/Aluprofil-40x40L-I-Typ-Nut-8
+https://www.motedis.com/de/Winkel-40-I-Typ-Nut-8
+https://www.fogegmbh.com/products/machine-vision-lighting/bar-lights/vl-bal/
